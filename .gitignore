@@ -1,0 +1,30 @@
+# Backend
+backend/target/
+backend/uploads/
+backend/*.log
+backend/.mvn/
+!backend/.mvn/wrapper/maven-wrapper.properties
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Env files
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Test uploads
+test-uploads/
+.claude/
